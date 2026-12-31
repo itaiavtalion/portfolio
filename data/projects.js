@@ -98,8 +98,9 @@ const PROJECTS = [
       { label: "Original case study (PDF)", href: "assets/pdf/hydro-valve-case-study.pdf", kind: "pdf" }
     ],
     downloads: {
-      heading: "CAD files",
+      heading: "Design files",
       files: [
+        { type: "PDF", label: "Bill of materials (HV-BOM-001, Rev A)", href: "assets/pdf/hydro-valve-bom.pdf", size: "5 KB" },
         { type: "STEP", label: "Full assembly (enclosure, electronics, valve, turbine)", href: "assets/cad/hydro-valve/hydro-valve-assembly.step", size: "3.0 MB" },
         { type: "STL", label: "Enclosure base", href: "assets/cad/hydro-valve/hydro-valve-enclosure-base.stl", size: "246 KB" },
         { type: "STL", label: "Enclosure lid with logo", href: "assets/cad/hydro-valve/hydro-valve-enclosure-lid.stl", size: "1.1 MB" },
