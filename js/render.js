@@ -354,6 +354,20 @@
       ]));
     }
 
+    if (p.downloads && p.downloads.files && p.downloads.files.length) {
+      c.appendChild(el('div', { class: 'block reveal' }, [
+        el('h2', { text: p.downloads.heading || 'CAD files' }),
+        p.downloads.note ? el('div', { class: 'prose' }, body(p.downloads.note)) : null,
+        el('div', { class: 'dls' }, p.downloads.files.map(function (f) {
+          return el('a', { href: f.href, class: 'dl', download: '' }, [
+            el('span', { class: 'dl__type', text: f.type }),
+            el('span', { class: 'dl__label', text: f.label }),
+            el('span', { class: 'dl__meta', text: f.size })
+          ]);
+        }))
+      ]));
+    }
+
     var prev = list[idx - 1], next = list[idx + 1];
     c.appendChild(el('nav', { class: 'pnav', 'aria-label': 'Project navigation' }, [
       prev ? el('a', { href: 'project.html?id=' + prev.id, class: 'prev' }, [el('span', { class: 'k', text: '← Previous' }), el('span', { class: 't', text: prev.title })]) : el('span'),
