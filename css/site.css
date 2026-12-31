@@ -231,3 +231,5 @@ strong { font-weight: 600; color: var(--text); }
 }
 
 @media (max-width: 480px) { .nav__logo span:last-child { display: none; } }
+
+.covermedia { display: grid; gap: var(--s-4); margin-top: var(--s-4); }

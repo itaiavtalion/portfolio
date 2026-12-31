@@ -20,6 +20,12 @@ const PROJECTS = [
     role: "Concept, electronics, firmware, enclosure",
     cover: "assets/img/hydro-valve/schematic.jpg",
     coverPosition: "50% 50%",
+    coverMedia: {
+      images: [
+        { src: "assets/img/hydro-valve/cad-assembly.jpg", caption: "CAD assembly: sealed enclosure with the lid set aside, showing the Heltec controller, buck and boost converters, MOSFET module and LiPo, with the motorized valve and micro-hydro turbine cabled in through glands." }
+      ],
+      videos: []
+    },
     summary:
       "Standard underground valves need hardwired power or recurring battery service. This system removes both. An in-line micro-hydro generator sits in the flow path and harvests kinetic energy every time the zone runs, keeping a 3.7 V LiPo in perpetual surplus. A Heltec ESP32 LoRa 32 controller sleeps at microamp levels and wakes on sub-GHz LoRa Channel Activity Detection, so the valve can be commanded through dense soil and buried valve pits using orders of magnitude less power than Wi-Fi or Bluetooth.",
     highlights: [

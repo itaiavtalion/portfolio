@@ -284,6 +284,13 @@
 
     c.appendChild(el('div', { class: 'cover reveal' }, el('img', { src: p.cover, alt: p.title, style: p.coverPosition ? 'object-position:' + p.coverPosition : null })));
 
+    if (p.coverMedia && ((p.coverMedia.images || []).length || (p.coverMedia.videos || []).length)) {
+      c.appendChild(el('div', { class: 'covermedia reveal' }, [
+        figs(p.coverMedia.images),
+        (p.coverMedia.videos && p.coverMedia.videos.length) ? el('div', { class: 'figs figs--videos' }, p.coverMedia.videos.map(videoFig)) : null
+      ]));
+    }
+
     if (p.highlights && p.highlights.length) {
       c.appendChild(el('div', { class: 'highlights reveal' }, p.highlights.map(function (h) {
         return el('div', { class: 'hl' }, [el('span', { class: 'hl__value', html: rich(h.value) }), el('span', { class: 'hl__label', html: rich(h.label) })]);
