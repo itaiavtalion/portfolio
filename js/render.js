@@ -236,7 +236,7 @@
     return el('div', { class: 'figs' + (n > 1 ? ' figs--' + n : '') }, images.map(figure));
   }
   function videoFig(v) {
-    return el('figure', { class: 'fig fig--video' }, [
+    return el('figure', { class: 'fig fig--video' + (v.wide ? ' fig--wide' : '') }, [
       el('div', { class: 'fig__frame' }, el('video', { src: v.src, poster: v.poster || null, controls: true, playsinline: true, preload: 'none' })),
       v.caption ? el('figcaption', { html: rich(v.caption) }) : null
     ]);

@@ -233,3 +233,6 @@ strong { font-weight: 600; color: var(--text); }
 @media (max-width: 480px) { .nav__logo span:last-child { display: none; } }
 
 .covermedia { display: grid; gap: var(--s-4); margin-top: var(--s-4); }
+.figs--videos:has(.fig--wide) { grid-template-columns: 1fr; }
+.fig--video.fig--wide .fig__frame { aspect-ratio: 16 / 9; max-width: none; }
+.fig--video.fig--wide video { object-fit: contain; }
