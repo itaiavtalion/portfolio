@@ -99,7 +99,6 @@ const PROJECTS = [
     ],
     downloads: {
       heading: "CAD files",
-      note: "Concept model of the enclosure assembly. Purchased components are modeled from product photos with estimated dimensions, and the enclosure has not been printed or seal-tested, so have it checked by someone qualified before building or using it.",
       files: [
         { type: "STEP", label: "Full assembly (enclosure, electronics, valve, turbine)", href: "assets/cad/hydro-valve/hydro-valve-assembly.step", size: "3.0 MB" },
         { type: "STL", label: "Enclosure base", href: "assets/cad/hydro-valve/hydro-valve-enclosure-base.stl", size: "246 KB" },
