@@ -69,7 +69,7 @@ const PROJECTS = [
           { src: "assets/img/hydro-valve/cad-assembly.jpg", caption: "CAD assembly of the sealed enclosure with the lid set aside, showing the controller, power converters, MOSFET module and LiPo, with the motorized valve and micro-hydro turbine cabled in through glands." }
         ],
         videos: [
-          { src: "assets/video/hydro-valve-build.mp4", poster: "assets/video/hydro-valve-build-poster.jpg", wide: true, caption: "Step-by-step assembly animation of the enclosure, electronics and wiring." }
+          { src: "assets/video/hydro-valve-build.mp4?v=2", poster: "assets/video/hydro-valve-build-poster.jpg?v=2", wide: true, caption: "Step-by-step assembly animation of the enclosure, electronics and wiring." }
         ]
       },
       {
