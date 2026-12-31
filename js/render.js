@@ -233,7 +233,8 @@
   function figs(images) {
     if (!images || !images.length) return null;
     var n = Math.min(images.length, 3);
-    return el('div', { class: 'figs' + (n > 1 ? ' figs--' + n : '') }, images.map(figure));
+    var stack = images.some(function (i) { return i.wide; });
+    return el('div', { class: 'figs' + (n > 1 && !stack ? ' figs--' + n : '') }, images.map(figure));
   }
   function videoFig(v) {
     return el('figure', { class: 'fig fig--video' + (v.wide ? ' fig--wide' : '') }, [

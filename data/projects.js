@@ -222,6 +222,17 @@ const PROJECTS = [
         ]
       },
       {
+        heading: "Scales to any size",
+        body:
+          "Every sign is built from three tile types. Corners carry the border on two sides, edges carry it on one, and middle tiles have no border and a dovetail joint on all four sides. A larger sign uses the same corner and edge pieces and adds more tiles, so nothing is redesigned when a client asks for a different size.\n\n" +
+          "The CAD layouts below show the same parts as a 2 x 3 sign and as an 8 x 8 sign.",
+        images: [
+          { src: "assets/img/nfc-signage/modular-tiles.jpg", wide: true, caption: "The three tile types: corner, edge and middle." },
+          { src: "assets/img/nfc-signage/modular-2x3.jpg", wide: true, caption: "2 x 3 layout, exploded and assembled: four corners and two edges." },
+          { src: "assets/img/nfc-signage/modular-8x8.jpg", wide: true, caption: "8 x 8 layout, exploded and assembled: four corners, 24 edges and 36 middle tiles." }
+        ]
+      },
+      {
         heading: "Finished product and client deployment",
         body:
           "The manufactured product combines high-contrast wood-textured filaments, clean typography and seamless smart-device integration. The sign shown at the top of this page was custom-built for an award-winning landscaping company as an interactive touchpoint for customer inquiries.",
