@@ -230,6 +230,9 @@ const PROJECTS = [
           { src: "assets/img/nfc-signage/modular-tiles.jpg", wide: true, caption: "The three tile types: corner, edge and middle." },
           { src: "assets/img/nfc-signage/modular-2x3.jpg", wide: true, caption: "2 x 3 layout, exploded and assembled: four corners and two edges." },
           { src: "assets/img/nfc-signage/modular-8x8.jpg", wide: true, caption: "8 x 8 layout, exploded and assembled: four corners, 24 edges and 36 middle tiles." }
+        ],
+        videos: [
+          { src: "assets/video/nfc-signage-build.mp4", poster: "assets/video/nfc-signage-build-poster.jpg", wide: true, caption: "Build animation: the tag panel prints to the pause, the NFC sticker is set in and printed over, then the snap joints, frame corners and faces go together into the finished sign. Shown with a sample business." }
         ]
       },
       {
