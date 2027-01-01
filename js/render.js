@@ -279,7 +279,7 @@
     if (p.draft) {
       c.appendChild(el('div', { class: 'draft-note reveal', style: 'margin-bottom:24px' }, [
         el('b', { text: 'In progress' }),
-        el('span', { text: 'This write-up is being completed. Highlighted text marks details still to be filled in; photos, CAD and demo videos are real.' })
+        el('span', { text: p.draftNote || 'This write-up is being completed. Highlighted text marks details still to be filled in; photos, CAD and demo videos are real.' })
       ]));
     }
 
